@@ -1,31 +1,49 @@
-# Mart Emmanuel B. Pascual — Hunter Portfolio
+# Mart Emmanuel B. Pascual — Portfolio
 
-A responsive, GitHub Pages-ready student portfolio with a blue-and-black dungeon/system-inspired theme.
+A Solo Leveling-inspired personal portfolio with a blue-and-black theme.
 
-## Files
-- `index.html` — page content and editable lab task cards
-- `style.css` — theme, layout, responsive design, animations, and hover effects
-- `script.js` — mobile navigation, scroll reveals, active navigation, cursor glow, and optional music controls
+## Project structure
 
-## Preview locally
-Open `index.html` in a browser. For best results, use a local development server (for example, VS Code Live Server).
-
-## Publish with GitHub Pages
-1. Create a GitHub repository (for example, `Mart-portfolio`).
-2. Upload `index.html`, `style.css`, and `script.js` to the repository's root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select **main** and **/(root)**, then click **Save**.
-6. Wait for GitHub to publish the site. Your page URL will appear in the Pages settings.
+```text
+.
+├── index.html
+├── README.md
+├── LICENSE
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── assets/
+    ├── images/
+    ├── music/
+    └── icons/
+```
 
 ## Customize your portfolio
-- **Lab cards:** In `index.html`, find `<!-- EDIT THESE CARDS -->`. Edit the title, description, status, date, and `href`. Duplicate an entire `<article class="lab-card panel reveal">...</article>` to add more.
-- **Profile:** Update the introduction and player data in the Profile section.
-- **Skills:** Change the skill names, descriptions, and inline bar widths (for example `style="width:55%"`).
-- **Email:** Replace `your-email@example.com` in the Contact section.
-- **Music:** Visitors can choose an audio file from their own device using the music control. The audio file is not uploaded to GitHub and is not included in the site.
+
+1. Open `index.html` and update the text, profile details, and lab task card content.
+2. Edit `css/style.css` to change colors, spacing, fonts, animations, and responsive layout.
+3. Edit `js/script.js` to update interactive features and music controls.
+4. Put image files in `assets/images/` and reference them with paths such as `assets/images/profile.jpg`.
+5. Put an MP3 file in `assets/music/` and update the music player's audio source in the HTML to `assets/music/your-song.mp3`.
+
+The `assets` folders are included as placeholders; add your own media files before publishing.
+
+## Run locally
+
+Open `index.html` in a browser. For best results, use VS Code with the Live Server extension.
+
+## Publish with GitHub Pages
+
+1. Create a GitHub repository (for example, `MyPortfolio`).
+2. Upload the contents of this folder to the repository's root. Make sure `index.html` is at the root level.
+3. Open **Settings → Pages**.
+4. Under **Build and deployment**, choose **Deploy from a branch**.
+5. Select branch `main` and folder `/ (root)`, then save.
+6. Wait for GitHub Pages to publish the site. The published URL will appear in the Pages settings.
 
 ## Notes
-- The visual theme is an original blue/black fantasy-system interface and does not require copyrighted character images.
-- Google Fonts are loaded online; system fallback fonts are used if unavailable.
-- Replace all bracketed placeholders before submitting or sharing your portfolio.
+
+- Keep the folder names and relative file paths unchanged so the CSS and JavaScript load correctly.
+- Replace placeholder lab tasks and social/contact links with your actual information.
+- Only add music that you have permission to use.
