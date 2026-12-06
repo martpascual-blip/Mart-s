@@ -11,7 +11,7 @@ A responsive, GitHub Pages-ready student portfolio with a blue-and-black dungeon
 Open `index.html` in a browser. For best results, use a local development server (for example, VS Code Live Server).
 
 ## Publish with GitHub Pages
-1. Create a GitHub repository (for example, `sven-portfolio`).
+1. Create a GitHub repository (for example, `Mart-portfolio`).
 2. Upload `index.html`, `style.css`, and `script.js` to the repository's root.
 3. Open **Settings → Pages**.
 4. Under **Build and deployment**, choose **Deploy from a branch**.
